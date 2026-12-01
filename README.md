@@ -1,6 +1,6 @@
 # Ebenhoeh80/.github
 
-[Deutsch](README.de.md) · [English](README.md)
+[English](README.md) · [Deutsch](README.de.md)
 
 Shared community health files and reusable workflows for my Home Assistant integrations
 ([welock-bluetooth](https://github.com/Ebenhoeh80/welock-bluetooth),
