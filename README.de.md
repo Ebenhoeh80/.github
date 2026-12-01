@@ -44,3 +44,12 @@ Versionen dieses Workflows sind getaggt (`v1`, …); aufrufende Repositories pin
 vorgeschlagenen Stufen und die Schritte für die einmalige Einrichtung. `tools/activate_sponsors.py`
 ergänzt den Sponsor-Knopf in der Funding-Datei und in den READMEs der Repositories, sobald GitHub das
 Profil freigegeben hat.
+
+## Unterstützung
+
+Wenn dieses Projekt dir Zeit erspart oder hilft, kannst du die Weiterentwicklung unterstützen:
+
+- [Als GitHub-Sponsor unterstützen](https://github.com/sponsors/Ebenhoeh80)
+- [Über PayPal spenden](https://www.paypal.com/pool/9p84qTHCFr?sr=wccr)
+- [Buy me a Coffee](https://buymeacoffee.com/daneben)
+

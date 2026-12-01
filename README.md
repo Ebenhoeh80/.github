@@ -43,3 +43,12 @@ Versions of this workflow are tagged (`v1`, …); callers pin a major tag.
 [GITHUB-SPONSORS.md](GITHUB-SPONSORS.md) (English and German) holds the profile texts, the suggested tiers
 and the steps for the one-time setup. `tools/activate_sponsors.py` adds the Sponsor button to the funding
 file and the READMEs of the repositories once GitHub has approved the profile.
+
+## Support
+
+If this project saves you time or helps you, you can support continued development:
+
+- [Sponsor on GitHub](https://github.com/sponsors/Ebenhoeh80)
+- [Donate via PayPal](https://www.paypal.com/pool/9p84qTHCFr?sr=wccr)
+- [Buy me a Coffee](https://buymeacoffee.com/daneben)
+
