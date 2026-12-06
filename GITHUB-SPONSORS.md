@@ -1,7 +1,8 @@
 # GitHub Sponsors: preparation / Vorbereitung
 
-**Status:** prepared, **not active**. Nothing in the repositories points to GitHub Sponsors yet.
-Everything below is ready to use as soon as the profile has been approved.
+**Status:** the sponsor page is live at <https://github.com/sponsors/Ebenhoeh80> but still shows GitHub's default text.
+The final, copy-paste ready content (English first, then German) is in **[SPONSORS-CONTENT.md](SPONSORS-CONTENT.md)**.
+This file keeps the background, the manual setup steps and the principles.
 *(Deutsch: siehe weiter unten.)*
 
 - [English](#english)
@@ -53,18 +54,20 @@ tax, and possibly VAT unless the small-business rule applies. Ask a tax advisor 
 
 ### 3. Suggested tiers
 
-| Tier | Amount | Meaning |
-| :--- | :--- | :--- |
-| Coffee | 3 € / month | A small thank-you, keeps the lights on. |
-| Supporter | 5 € / month | Helps with test hardware and tools. |
-| Backer | 10 € / month | Covers a good part of the running costs. |
-| Patron | 25 € / month | Same as above; your name or handle appears in the README's thank-you section if your sponsorship is **public**. |
-| One-time | 5 / 10 / 25 / 50 / 100 € | A single contribution. |
+The live setup uses USD. The exact texts and amounts are in SPONSORS-CONTENT.md; GitHub names the monthly tiers from the amount.
 
-No tier promises anything contractual (no priority support, no feature guarantees). An optional goal:
-*"Bluetooth proxies and test hardware: 100 €"*.
+| Amount (USD) | Meaning |
+| :--- | :--- |
+| $3 / month | A small thank-you. Covers the electricity for one more round of testing. |
+| $5 / month | Helps maintain the integrations and replace test hardware when it wears out. |
+| $10 / month | Covers a meaningful share of tools, adapters and ongoing maintenance. |
+| $25 / month | Keeps long-term maintenance possible: updates, tests and new test devices. |
+| $5 / $10 / $25 / $50 / $100 one-time | A single contribution each, no subscription. |
 
-### 4. After GitHub has approved the profile (the assistant does this)
+No tier promises anything contractual (no priority support, no feature guarantees). The optional goal:
+*"Bluetooth proxies & test hardware: $100"*.
+
+### 4. After GitHub approved the profile (done locally)
 
 1. In a clone of every repository (`welock-bluetooth`, `zte-h186`, `ha-maxcube`, `.github`) run
    `python tools/activate_sponsors.py <folders>`. It adds `github: Ebenhoeh80` to `FUNDING.yml` and a
@@ -133,18 +136,20 @@ Vor der ersten Auszahlung bitte einen Steuerberater fragen.
 
 ### 3. Vorgeschlagene Stufen
 
-| Stufe | Betrag | Bedeutung |
-| :--- | :--- | :--- |
-| Kaffee | 3 € / Monat | Ein kleines Dankeschön, hält das Licht an. |
-| Unterstützer | 5 € / Monat | Hilft bei Testgeräten und Werkzeugen. |
-| Förderer | 10 € / Monat | Deckt einen guten Teil der laufenden Kosten. |
-| Gönner | 25 € / Monat | Wie oben; dein Name oder Benutzername erscheint im Dank-Abschnitt der README, wenn dein Sponsoring **öffentlich** ist. |
-| Einmalig | 5 / 10 / 25 / 50 / 100 € | Ein einzelner Beitrag. |
+Das Live-Setup nutzt USD. Die genauen Texte und Beträge stehen in SPONSORS-CONTENT.md; GitHub benennt die monatlichen Stufen nach dem Betrag.
+
+| Betrag (USD) | Bedeutung |
+| :--- | :--- |
+| $3 / Monat | Ein kleines Dankeschön. Deckt den Strom für eine weitere Testreihe. |
+| $5 / Monat | Hilft bei der Pflege der Integrationen und beim Ersatz verschleißter Testgeräte. |
+| $10 / Monat | Deckt einen nennenswerten Teil von Werkzeugen, Adaptern und laufender Pflege. |
+| $25 / Monat | Macht langfristige Pflege möglich: Updates, Tests und neue Testgeräte. |
+| $5 / $10 / $25 / $50 / $100 einmalig | Jeweils ein einzelner Beitrag, kein Abo. |
 
 Keine Stufe verspricht etwas Vertragliches (kein Vorrang-Support, keine Funktionszusagen). Ein optionales
-Ziel: *„Bluetooth-Proxys und Testgeräte: 100 €“*.
+Ziel: *„Bluetooth-Proxys & Testgeräte: $100“*.
 
-### 4. Nachdem GitHub das Profil freigegeben hat (das erledigt der Assistent)
+### 4. Nachdem GitHub das Profil freigegeben hat (lokal erledigt)
 
 1. In einem Klon jedes Repositorys (`welock-bluetooth`, `zte-h186`, `ha-maxcube`, `.github`)
    `python tools/activate_sponsors.py <Ordner>` ausführen. Das Skript trägt `github: Ebenhoeh80` in die

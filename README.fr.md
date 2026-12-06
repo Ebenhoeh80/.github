@@ -38,14 +38,26 @@ Le zip contient les fichiers de l'intégration à sa racine (ce que HACS attend 
 
 Les versions de ce workflow sont taguées (`v1`, …) ; les appelants épinglent un tag majeur.
 
-## GitHub Sponsors (préparé, non actif)
+## GitHub Sponsors (actif)
 
-[GITHUB-SPONSORS.md](GITHUB-SPONSORS.md) (anglais et allemand) contient les textes du profil, les niveaux suggérés et les étapes de la configuration unique. `tools/activate_sponsors.py` ajoute le bouton Sponsor au fichier de financement et aux README des dépôts une fois que GitHub a approuvé le profil.
+[SPONSORS-CONTENT.md](SPONSORS-CONTENT.md) contient les textes finaux du profil, prêts à être copiés (anglais et allemand), les niveaux et l'objectif. [GITHUB-SPONSORS.md](GITHUB-SPONSORS.md) conserve le contexte et les principes de la configuration. `tools/activate_sponsors.py` ajoute le bouton Sponsor et l'entrée `FUNDING.yml` aux dépôts.
 
-## Soutien
+## ❤️ Soutenir ce projet
 
-Si ce projet vous fait gagner du temps ou vous aide, vous pouvez soutenir le développement continu :
+<div align="center">
 
-- [Sponsoriser sur GitHub](https://github.com/sponsors/Ebenhoeh80)
-- [Faire un don via PayPal](https://www.paypal.com/pool/9p84qTHCFr?sr=wccr)
-- [Buy me a Coffee](https://buymeacoffee.com/daneben)
+**Je maintiens ces fichiers et workflows communautaires communs pendant mon temps libre et je couvre moi-même les frais courants.**
+
+Le sponsoring est facultatif et n'ouvre droit à aucun support, aucune fonctionnalité ni aucun délai de réponse. Chaque contribution, même modeste, aide. Merci ! 🙏
+
+<a href="https://github.com/sponsors/Ebenhoeh80">
+  <img src="https://img.shields.io/badge/%E2%9D%A4%20Sponsor%20on%20GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsoriser sur GitHub" height="42">
+</a>
+<a href="https://www.paypal.com/pool/9p84qTHCFr?sr=wccr">
+  <img src="https://img.shields.io/badge/%E2%9D%A4%20Donate%20via%20PayPal-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Faire un don via PayPal" height="42">
+</a>
+<a href="https://buymeacoffee.com/daneben">
+  <img src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" height="42">
+</a>
+
+</div>
