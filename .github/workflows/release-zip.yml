@@ -85,7 +85,7 @@ jobs:
           unzip -l "${ZIP_NAME}" | grep -q "^ *[0-9].*manifest.json$"
 
       - name: Create or update the release and attach the zip
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           tag_name: ${{ github.ref_name }}
           body_path: release-notes.md
